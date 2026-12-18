@@ -36,6 +36,7 @@ const loaded = Model.make({
   website: '',
   sheet: SheetState.Loaded({ sheet }),
   submission: Submission.Editing(),
+  screaming: false,
 })
 
 describe('sign-up sheet', () => {

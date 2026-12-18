@@ -27,6 +27,7 @@ const editing = Model.make({
   website: '',
   sheet: SheetState.Loaded({ sheet }),
   submission: Submission.Editing(),
+  screaming: false,
 })
 
 describe('update', () => {
